@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720">
+  <defs>
+    <linearGradient id="skyGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#050B08"/>
+      <stop offset="55%" stop-color="#0A1A12"/>
+      <stop offset="100%" stop-color="#102B1B"/>
+    </linearGradient>
+    <radialGradient id="aurora" cx="65%" cy="28%" r="48%">
+      <stop offset="0%" stop-color="#00C878" stop-opacity="0.45"/>
+      <stop offset="50%" stop-color="#B6FF5C" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#050B08" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="720" fill="url(#skyGrad)"/>
+  <rect width="1200" height="720" fill="url(#aurora)"/>
+  <!-- Stars -->
+  <g fill="#F3F7F2" opacity="0.65">
+    <rect x="140" y="90" width="4" height="4"/>
+    <rect x="310" y="140" width="6" height="6" fill="#B6FF5C"/>
+    <rect x="520" y="75" width="4" height="4"/>
+    <rect x="860" y="110" width="5" height="5" fill="#00C878"/>
+    <rect x="1020" y="160" width="4" height="4"/>
+  </g>
+  <!-- Distant Emerald Cliffs -->
+  <polygon points="0,720 0,430 160,310 340,410 530,240 720,380 910,210 1080,350 1200,290 1200,720" fill="#0A1510"/>
+  <!-- Midground Forest Ridges -->
+  <polygon points="0,720 0,520 210,430 430,510 640,390 870,490 1050,410 1200,480 1200,720" fill="#102B1B"/>
+  <!-- Floating Voxel Monolith -->
+  <g transform="translate(820,250)">
+    <rect x="-55" y="-55" width="110" height="110" fill="#0A1510" stroke="#00C878" stroke-width="3"/>
+    <rect x="-55" y="-55" width="110" height="24" fill="#00C878"/>
+    <rect x="-20" y="-10" width="40" height="40" fill="#B6FF5C" opacity="0.75"/>
+  </g>
+  <!-- Foreground Voxel Trees & Grass -->
+  <rect x="0" y="590" width="1200" height="130" fill="#050B08"/>
+  <rect x="0" y="582" width="1200" height="10" fill="#00C878" opacity="0.75"/>
+  <g transform="translate(150,460)">
+    <rect x="28" y="60" width="24" height="70" fill="#1A261F"/>
+    <rect x="0" y="0" width="80" height="68" fill="#102B1B" stroke="#00C878" stroke-width="2"/>
+  </g>
+  <g transform="translate(260,485)">
+    <rect x="22" y="45" width="18" height="55" fill="#1A261F"/>
+    <rect x="0" y="0" width="62" height="50" fill="#0E2417" stroke="#B6FF5C" stroke-width="1.5"/>
+  </g>
+</svg>

@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720">
+  <defs>
+    <linearGradient id="cinderSky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0B0505"/>
+      <stop offset="55%" stop-color="#220C0A"/>
+      <stop offset="100%" stop-color="#3B1510"/>
+    </linearGradient>
+    <radialGradient id="lavaGlow" cx="50%" cy="68%" r="50%">
+      <stop offset="0%" stop-color="#FB923C" stop-opacity="0.55"/>
+      <stop offset="55%" stop-color="#EF4444" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#0B0505" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="720" fill="url(#cinderSky)"/>
+  <rect width="1200" height="720" fill="url(#lavaGlow)"/>
+  <!-- Basalt Spires -->
+  <polygon points="0,720 0,380 140,220 260,390 420,170 590,360 760,150 930,370 1090,210 1200,340 1200,720" fill="#140908"/>
+  <polygon points="0,720 0,490 210,410 420,500 640,380 860,490 1060,400 1200,480 1200,720" fill="#210E0B"/>
+  <!-- Floating Cinder Core Monolith -->
+  <g transform="translate(600,260)">
+    <rect x="-62" y="-62" width="124" height="124" fill="#1A0B09" stroke="#FB923C" stroke-width="3"/>
+    <rect x="-26" y="-26" width="52" height="52" fill="#FACC15" opacity="0.85"/>
+    <rect x="-12" y="-12" width="24" height="24" fill="#FFFBEB"/>
+  </g>
+  <!-- Lava River -->
+  <rect x="0" y="595" width="1200" height="125" fill="#120706"/>
+  <rect x="0" y="585" width="1200" height="12" fill="#FB923C" opacity="0.85"/>
+  <!-- Rising Embers -->
+  <g fill="#FACC15" opacity="0.75">
+    <rect x="230" y="180" width="8" height="8"/>
+    <rect x="470" y="120" width="6" height="6" fill="#FB923C"/>
+    <rect x="840" y="150" width="10" height="10"/>
+    <rect x="970" y="260" width="6" height="6" fill="#EF4444"/>
+  </g>
+</svg>

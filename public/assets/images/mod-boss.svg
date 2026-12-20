@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500">
+  <defs>
+    <radialGradient id="bossGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#00C878" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#050B08" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="500" fill="#050B08"/>
+  <rect width="800" height="500" fill="url(#bossGlow)"/>
+  <!-- Boss Crown & Warden Eyes -->
+  <g transform="translate(400,250)">
+    <polygon points="-150,-60 -95,-145 -45,-70 0,-160 45,-70 95,-145 150,-60 120,65 -120,65" fill="#102B1B" stroke="#00C878" stroke-width="4"/>
+    <rect x="-78" y="-20" width="44" height="26" rx="4" fill="#B6FF5C"/>
+    <rect x="34" y="-20" width="44" height="26" rx="4" fill="#B6FF5C"/>
+    <polygon points="0,12 24,42 0,72 -24,42" fill="#00C878"/>
+    <rect x="-135" y="95" width="270" height="16" rx="8" fill="#0A1510" stroke="#00C878" stroke-width="2"/>
+    <rect x="-131" y="99" width="195" height="8" rx="4" fill="#B6FF5C"/>
+  </g>
+</svg>

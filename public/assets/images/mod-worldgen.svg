@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#050B08"/>
+      <stop offset="60%" stop-color="#0E2418"/>
+      <stop offset="100%" stop-color="#102B1B"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#sky)"/>
+  <circle cx="610" cy="115" r="52" fill="#B6FF5C" opacity="0.22"/>
+  <circle cx="610" cy="115" r="34" fill="#00C878" opacity="0.7"/>
+  <!-- Voxel Mountain Ranges -->
+  <polygon points="0,500 0,300 110,180 220,270 350,120 490,260 630,155 800,290 800,500" fill="#0A1510" stroke="#00C878" stroke-width="2"/>
+  <polygon points="0,500 0,360 150,260 280,340 420,220 580,330 720,250 800,320 800,500" fill="#102B1B" stroke="#B6FF5C" stroke-width="1.5" opacity="0.9"/>
+  <rect x="0" y="410" width="800" height="90" fill="#050B08" opacity="0.85"/>
+  <rect x="330" y="120" width="40" height="40" fill="#00C878" opacity="0.5"/>
+</svg>

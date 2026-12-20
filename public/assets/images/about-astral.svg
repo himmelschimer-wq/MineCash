@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720">
+  <defs>
+    <linearGradient id="astralSky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#050711"/>
+      <stop offset="55%" stop-color="#0D1226"/>
+      <stop offset="100%" stop-color="#151D3B"/>
+    </linearGradient>
+    <radialGradient id="astralHalo" cx="55%" cy="35%" r="48%">
+      <stop offset="0%" stop-color="#A855F7" stop-opacity="0.45"/>
+      <stop offset="50%" stop-color="#22D3EE" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#050711" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="720" fill="url(#astralSky)"/>
+  <rect width="1200" height="720" fill="url(#astralHalo)"/>
+  <!-- Stars -->
+  <g fill="#E0F2FE" opacity="0.8">
+    <rect x="130" y="95" width="5" height="5"/>
+    <rect x="290" y="160" width="6" height="6" fill="#22D3EE"/>
+    <rect x="540" y="80" width="4" height="4"/>
+    <rect x="880" y="120" width="6" height="6" fill="#C084FC"/>
+    <rect x="1040" y="170" width="4" height="4"/>
+  </g>
+  <!-- Floating Islands -->
+  <g transform="translate(290,340)">
+    <polygon points="-130,0 130,0 85,75 -85,75" fill="#131B36" stroke="#22D3EE" stroke-width="2.5"/>
+    <rect x="-130" y="-14" width="260" height="16" fill="#22D3EE" opacity="0.7"/>
+  </g>
+  <g transform="translate(820,280)">
+    <polygon points="-160,0 160,0 100,95 -100,95" fill="#171E3D" stroke="#C084FC" stroke-width="2.5"/>
+    <rect x="-160" y="-16" width="320" height="18" fill="#A855F7" opacity="0.75"/>
+    <rect x="-25" y="-130" width="50" height="114" fill="#0B1024" stroke="#22D3EE" stroke-width="2"/>
+    <rect x="-10" y="-105" width="20" height="20" fill="#67E8F9"/>
+  </g>
+  <rect x="0" y="610" width="1200" height="110" fill="#050711"/>
+  <rect x="0" y="604" width="1200" height="8" fill="#22D3EE" opacity="0.65"/>
+</svg>

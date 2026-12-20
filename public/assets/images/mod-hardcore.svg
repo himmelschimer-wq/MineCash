@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500">
+  <defs>
+    <radialGradient id="blood" cx="50%" cy="42%" r="48%">
+      <stop offset="0%" stop-color="#EF4444" stop-opacity="0.45"/>
+      <stop offset="60%" stop-color="#102B1B" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#050B08" stop-opacity="1"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="500" fill="#050B08"/>
+  <rect width="800" height="500" fill="url(#blood)"/>
+  <circle cx="400" cy="185" r="95" fill="#EF4444" opacity="0.78"/>
+  <circle cx="400" cy="185" r="115" fill="none" stroke="#EF4444" stroke-width="2" stroke-dasharray="10 8" opacity="0.6"/>
+  <!-- Voxel Skull Emblem -->
+  <g transform="translate(400,265)" fill="#0A1510" stroke="#EF4444" stroke-width="3">
+    <rect x="-64" y="-65" width="128" height="105" rx="10"/>
+    <rect x="-40" y="40" width="80" height="34" rx="4"/>
+    <rect x="-42" y="-34" width="28" height="28" fill="#EF4444" stroke="none"/>
+    <rect x="14" y="-34" width="28" height="28" fill="#EF4444" stroke="none"/>
+    <rect x="-10" y="6" width="20" height="22" fill="#EF4444" stroke="none"/>
+  </g>
+</svg>

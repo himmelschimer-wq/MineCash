@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720">
+  <defs>
+    <linearGradient id="citadelSky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#050B08"/>
+      <stop offset="65%" stop-color="#0B1D14"/>
+      <stop offset="100%" stop-color="#102B1B"/>
+    </linearGradient>
+    <radialGradient id="gateGlow" cx="50%" cy="60%" r="42%">
+      <stop offset="0%" stop-color="#B6FF5C" stop-opacity="0.45"/>
+      <stop offset="55%" stop-color="#00C878" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#050B08" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="720" fill="url(#citadelSky)"/>
+  <rect width="1200" height="720" fill="url(#gateGlow)"/>
+  <!-- Citadel Towers -->
+  <g stroke="#00C878" stroke-width="2.5">
+    <rect x="240" y="210" width="130" height="390" fill="#0A1510"/>
+    <rect x="830" y="210" width="130" height="390" fill="#0A1510"/>
+    <rect x="370" y="300" width="460" height="300" fill="#102B1B"/>
+    <rect x="480" y="140" width="240" height="160" fill="#102B1B"/>
+    <!-- Glowing Portal Arch -->
+    <rect x="535" y="390" width="130" height="210" rx="65" fill="#00C878" opacity="0.75"/>
+    <rect x="565" y="425" width="70" height="175" rx="35" fill="#B6FF5C"/>
+    <!-- Tower Windows -->
+    <rect x="290" y="280" width="30" height="48" fill="#B6FF5C"/>
+    <rect x="880" y="280" width="30" height="48" fill="#B6FF5C"/>
+    <rect x="580" y="190" width="40" height="55" fill="#B6FF5C"/>
+  </g>
+  <rect x="0" y="600" width="1200" height="120" fill="#050B08"/>
+  <rect x="0" y="592" width="1200" height="8" fill="#00C878" opacity="0.8"/>
+</svg>

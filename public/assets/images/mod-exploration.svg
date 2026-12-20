@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500">
+  <rect width="800" height="500" fill="#07110C"/>
+  <g stroke="#00C878" stroke-opacity="0.22" stroke-width="1.5" fill="none">
+    <circle cx="400" cy="250" r="90"/>
+    <circle cx="400" cy="250" r="150"/>
+    <circle cx="400" cy="250" r="210"/>
+    <path d="M120 250H680M400 40V460"/>
+  </g>
+  <!-- Compass Rose -->
+  <g transform="translate(400,250)">
+    <polygon points="0,-135 28,-28 135,0 28,28 0,135 -28,28 -135,0 -28,-28" fill="#102B1B" stroke="#00C878" stroke-width="3"/>
+    <polygon points="0,-135 16,-16 0,0 -16,-16" fill="#B6FF5C"/>
+    <polygon points="0,135 16,16 0,0 -16,16" fill="#00C878" opacity="0.7"/>
+    <circle cx="0" cy="0" r="18" fill="#050B08" stroke="#B6FF5C" stroke-width="3"/>
+  </g>
+</svg>
